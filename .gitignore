@@ -1,0 +1,17 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# Archives de deploiement Lambda
+*.zip
+
+# Divers
+.env
+.DS_Store
